@@ -45,23 +45,22 @@ def render_tree(root: Path, tree, base_dir: Path, depth=0):
     indent = "  " * depth
     out = []
     out.append(f'{indent}<ul>')
-    # dirs
+
+    # directories (plain text, no links)
     for dname, subtree in tree["dirs"].items():
-        dpath = root / dname
-        # link to directory's own index.html if it exists, else link to the dir itself
-        dir_index = dpath / "index.html"
-        href_target = dir_index if dir_index.exists() else dpath
-        href = html.escape(rel_href(base_dir, href_target))
         label = html.escape(dname + "/")
-        out.append(f'{indent}  <li class="dir"><a href="{href}">{label}</a>')
+        out.append(f'{indent}  <li class="dir">{label}')
+        dpath = root / dname
         out.extend(render_tree(dpath, subtree, base_dir, depth + 2))
         out.append(f'{indent}  </li>')
-    # files
+
+    # files (clickable)
     for fname in tree["files"]:
         fpath = root / fname
         href = html.escape(rel_href(base_dir, fpath))
         label = html.escape(fname)
         out.append(f'{indent}  <li class="file"><a href="{href}">{label}</a></li>')
+
     out.append(f'{indent}</ul>')
     return out
 
