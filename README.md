@@ -15,5 +15,6 @@ This repo was hand crafted to run on Github Pages from content in the restsql-sd
 5. Modify Java API Pages menu to point to ../examples.
 6. Create index.html from examples content using new tools/generate-index.py
 7. Expand javadoc jar into javadoc
-8. Push as branch gh-pages
-9. In restsql.github.io > Settings, configure Pages featue
+8. Fix hyperlink ../README-FRAMEWORK-DEVELOPERS.md
+9. Push as branch gh-pages
+10. In restsql.github.io > Settings, configure Pages featue
