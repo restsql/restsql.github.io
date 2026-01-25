@@ -8,6 +8,8 @@ This repo was hand crafted to run on Github Pages from content in the restsql-sd
 
     a. About > Explore Service
     b. API > Java API Javadoc
+    c. API > HTTP API Explorer 
+    d. API > HTTP API Swagger UI
     
 4. Set up the Download html and dist files for latest, e.g. 0.8.13
 5. Modify Java API Pages menu to point to ../examples.
