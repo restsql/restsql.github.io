@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.9.2
+Created-By: 1.7.0_21-b12 (Oracle Corporation)
+Built-By: marksawers
+Specification-Vendor: restsql.org
+Specification-Title: restSQL javadoc
+Specification-Version: 0.8.13
+Implementation-Vendor: restsql.org
+Implementation-Title: restSQL javadoc
+Implementation-Version: 0.8.13
+
