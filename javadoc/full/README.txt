@@ -2,7 +2,7 @@ README.txt (24-Mar-2017)
 
 restSQL Deployment Guide
 
-Project website is at http://restsql.org. Distributions at http://restsql.org/dist. Release history at http://restsql.org/doc/ReleaseHistory.html. Source code hosted at http://github.com/restsql.
+Project website is at https://restsql.github.io. Distributions at https://restsql.github.io/dist. Release history at https://restsql.github.io/doc/ReleaseHistory.html. Source code hosted at http://github.com/restsql.
 
 -------------------------------------------------------------------------------
 Structure and Distributions

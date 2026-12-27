@@ -3,7 +3,7 @@ Last Update: 0.8.13
 
 This document describes framework developer requirements, framework structure, and the procedure to release a new version of restsql.
 
-Project website is at http://restsql.org. Distributions at http://restsql.org/dist. Release history at http://restsql.org/doc/ReleaseHistory.html. Source code hosted at http://github.com/restsql.
+Project website is at https://restsql.github.io. Distributions at https://restsql.github.io/dist. Release history at https://restsql.github.io/doc/ReleaseHistory.html. Source code hosted at http://github.com/restsql.
 
 # Development
 
@@ -312,7 +312,7 @@ Testing SQL and Administrative resource authentication and authorization via the
 All should pass.
 
 ## App Server Testing
-The framework is designed to run on JEE compliant app servers. It was tested on Tomcat, JBoss and Weblogic. See [Architecture](http://restsql.org/doc/Architecture.html) for the versions. Every release should be at least tested with Tomcat, and this is also the bundled server in the docker image. Use your judgement if JBoss and Weblogic may be impacted for your new feature.
+The framework is designed to run on JEE compliant app servers. It was tested on Tomcat, JBoss and Weblogic. See [Architecture](https://restsql.github.io/doc/Architecture.html) for the versions. Every release should be at least tested with Tomcat, and this is also the bundled server in the docker image. Use your judgement if JBoss and Weblogic may be impacted for your new feature.
 
 ## Automated Regression Testing
 There's a lot of stuff to run before we can be confident in release quality.

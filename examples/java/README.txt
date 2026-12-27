@@ -9,7 +9,7 @@ The examples are:
 -------------------------------------------------------------------------------
 Configuration
 
-First, follow the instructions for installing the SDK, particularly in setting up the sakila database. (See the restsql-sdk README or Deployment guide at http://restsql.org/doc/Deployment.html)
+First, follow the instructions for installing the SDK, particularly in setting up the sakila database. (See the restsql-sdk README or Deployment guide at https://restsql.github.io/doc/Deployment.html)
 
 The example-restsql.properties file is loaded by the examples. The sqlresources dir will need to be changed if your sdk is not installed at /restsql/eclipse-workspace/restsql-sdk. (Note that the sql resources dir is an absolute directory). You will also likely need to change the database configuration in the properties file.
 
